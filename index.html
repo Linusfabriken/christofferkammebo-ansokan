@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christoffer Kammebo</title>
+  <meta name="description" content="Christoffer Kammebo – foto, film och BTS.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #0e0e0e; color: #f2f2f2; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 6vh 20px 40px;
+    }
+    main { width: 100%; max-width: 960px; }
+    h1 {
+      font-size: clamp(2rem, 6vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+    }
+    .role {
+      margin-top: 8px;
+      color: #9a9a9a;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .video {
+      margin: 36px 0;
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .video iframe, .video video {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      border: 0;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 32px;
+      font-size: 1.1rem;
+    }
+    .contact a {
+      color: #f2f2f2;
+      text-decoration: none;
+      border-bottom: 1px solid #555;
+      padding-bottom: 2px;
+    }
+    .contact a:hover { border-color: #f2f2f2; }
+    footer { margin-top: auto; padding-top: 48px; color: #555; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Christoffer Kammebo</h1>
+    <p class="role">Foto · Film · BTS</p>
+
+    <div class="video">
+      <!-- ALTERNATIV 1: YouTube/Vimeo – byt VIDEO_ID mot ditt eget -->
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/VIDEO_ID?rel=0"
+        title="Showreel"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen></iframe>
+
+      <!-- ALTERNATIV 2: Egen videofil (ladda upp showreel.mp4 bredvid index.html),
+           ta bort iframe ovan och avkommentera raden nedan:
+      <video src="showreel.mp4" controls playsinline preload="metadata"></video>
+      -->
+    </div>
+
+    <div class="contact">
+      <a href="mailto:christoffer.kammebo@gmail.com">christoffer.kammebo@gmail.com</a>
+      <a href="tel:+46736733691">073-673 36 91</a>
+    </div>
+  </main>
+
+  <footer>© 2026 Christoffer Kammebo</footer>
+</body>
+</html>
